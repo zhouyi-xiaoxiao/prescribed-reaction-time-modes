@@ -566,3 +566,32 @@ records of an earlier version of this work, under a different title.  The
 full proof of the sufficient budget `B_cert` and the earlier direct-kill
 campaigns are documented there; release `v1.1.0` kept all code and numerical
 records of `v1.0.0` as legacy records.
+
+## Common questions
+
+### What does this repository provide?
+It provides the research materials described above, including the documented source, records, and reproduction or verification entry points that are present in this repository.
+
+### How do I reproduce the results?
+Start with the repository-specific commands in the README. Run the listed environment setup first, then the named reproduction, test, or report-generation command.
+
+### Which claims are supported?
+Only results recorded in the README, papers, data records, tests, and certificates in this repository are in scope.
+
+## Related projects and author
+
+- Research portfolio: https://zhouyixiaoxiao.com/research/
+- Author: https://zhouyixiaoxiao.com/
+- GitHub: https://github.com/zhouyi-xiaoxiao
+
+### BibTeX
+
+```bibtex
+@software{zhouyi_prescribed_reaction_time_modes,
+  author = {Zhouyi, Xiaoxiao},
+  title = {Programmable multimodality and saddle-node loss of reaction-time peaks under a fixed catalyst budget},
+  year = {2026},
+  url = {https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes}
+}
+```
+

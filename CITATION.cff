@@ -1,24 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this reproduction package, please cite both the article and this archived software/data version."
-title: "Reproduction package for Programmable multimodality and saddle-node loss of reaction-time peaks under a fixed catalyst budget"
+message: "If you use this research repository, please cite it."
+title: "Programmable multimodality and saddle-node loss of reaction-time peaks under a fixed catalyst budget"
 type: software
 authors:
   - family-names: Zhouyi
     given-names: Xiaoxiao
     affiliation: University of Bristol
-version: 1.3.0
-date-released: 2026-09-26
-commit: 6d3af8da4097333825d94f5d7ba06184b60233c3
+    website: https://zhouyixiaoxiao.com/
 repository-code: "https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes"
-url: "https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes/releases/tag/v1.3.0"
-license:
-  - MIT
-  - CC-BY-4.0
+url: "https://github.com/zhouyi-xiaoxiao/prescribed-reaction-time-modes"
+license: "MIT"
 keywords:
-  - reaction time
-  - Doi model
-  - first-passage time
-  - Feynman-Kac
-  - stochastic simulation
+  - reaction-time
+  - first-passage-time
+  - catalyst-placement
   - multimodality
+  - saddle-node
+  - feynman-kac
+  - stochastic-simulation
+  - lean4
   - reproducibility
+abstract: "Reproduction package studying prescribed reaction-time peaks, catalyst placement, multimodality, and saddle-node loss under a fixed budget."
