@@ -37,8 +37,8 @@ The archive contains:
   Isambard 3 supercomputer.
 
 **Manuscript.** The manuscript, its Supplementary Material and the graphical
-abstract are not part of this release; the manuscript will be linked here once
-it is published.  Theorem, proposition and section numbers quoted in these
+abstract are not part of this release. Manuscript in preparation (status checked
+2026-12-13); a permanent link will be added upon publication.  Theorem, proposition and section numbers quoted in these
 documents refer to the current manuscript draft and may change.
 
 This package is tag `v1.3.0` of

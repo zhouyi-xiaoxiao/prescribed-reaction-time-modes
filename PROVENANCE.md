@@ -111,8 +111,7 @@ interpreter when this release was prepared).
   `fb_v2_hero_channel.pdf` by `crop_hero_panel_a.py` (PyMuPDF redaction of
   the clipped-away panels; the kept region is unchanged).
 - **Manuscripts.**  The compiled article, Supplementary Material and
-  graphical abstract are not archived (no public preprint; the article will be
-  linked from `README.md` on publication).  The builder reads the compiled
+  graphical abstract are not archived. Manuscript in preparation (status checked 2026-12-13); a permanent link will be added from `README.md` upon publication.  The builder reads the compiled
   PDFs in the source repository and checks that both are newer than their
   LaTeX sources, that their logs report no undefined reference, that the
   Supplementary Material contains the Lean chapter and that the article cites

@@ -9,8 +9,7 @@ external private dataset and no access restriction, and no experimental data
 were generated.
 
 The compiled manuscript, its Supplementary Material and the graphical abstract
-are not included in this release; the manuscript will be linked from `README.md`
-once it is published.
+are not included in this release. Manuscript in preparation (status checked 2026-12-13); a permanent link will be added upon publication from `README.md`.
 Records are JSON unless stated otherwise (a few JSON-lines run logs and
 compressed NumPy `.npz` arrays).
 
